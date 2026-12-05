@@ -9,7 +9,6 @@ thumbnail:
 **“Les élèves prennent leur envol (Suite)”**
 
 #
-**Compte rendu Saint-Sandoux 2026**
 
 I) Les Participants  
  
