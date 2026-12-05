@@ -10,7 +10,7 @@ thumbnail:
 
 #
 
-I) Les Participants  
+**I) Les Participants** 
  
   - 5 apprentis (tous de niveau vert confirmé),  
   - 2 accompagnateurs : Hugues Mauras et Christophe Gasnot, 
