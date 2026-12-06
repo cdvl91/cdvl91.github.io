@@ -3,7 +3,7 @@ layout: post
 title: "Championnat de France de parapente de course handi fauteuil"
 date: ’2026-05-01T20:00:00.000+02:00’
 author: Pascal BARRILLON
-thumbnail: evenements/IMG-20260517-WA0020b.jpg
+thumbnail: evenements/IMG-20260517-WA0020c.jpg
 ---
 #
 
@@ -47,6 +47,6 @@ Le programme 2027, en construction, devrait me permettre de continuer sur cette 
 Pascal BARRILLON  
 ESRG section Parapente 
 
+[![]({{ site.static }}/evenements/IMG-20260517-WA0020.jpg)]({{ site.static }}/evenements/IMG-20260517-WA0020c.jpg)
 
-[![]({{ site.static }}/evenements/IMG-20260517-WA0021b.jpg)]({{ site.static }}/evenements/IMG-20260517-WA0021b.jpg)
-[![]({{ site.static }}/evenements/IMG-20260517-WA0020.jpg)]({{ site.static }}/evenements/IMG-20260517-WA0020.jpg)
+[![]({{ site.static }}/evenements/IMG-20260517-WA0021c.jpg)]({{ site.static }}/evenements/IMG-20260517-WA0021c.jpg)
