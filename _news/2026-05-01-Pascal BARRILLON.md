@@ -1,9 +1,9 @@
 ---
 ## "Championnat de France de parapente de course handi fauteuil"
 ---
+
 [Voir également le site de la FFVL](https://parapente.ffvl.fr/championnat-de-france-parapente-course-handi-fauteuil-2026).
 
-##
 
 **Compte-rendu de la saison 2026 par Pascal BARRILLON de l'ESRG, section Parapente** 
 
