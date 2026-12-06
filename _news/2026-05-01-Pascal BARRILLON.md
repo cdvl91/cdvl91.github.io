@@ -5,6 +5,7 @@ title: "Championnat de France de parapente de course handi fauteuil"
 
 **Compte-rendu de la saison 2026 par Pascal BARRILLON de l'ESRG, section Parapente** 
 
+(Voir sur la page de la FFVL : https://parapente.ffvl.fr/championnat-de-france-parapente-course-handi-fauteuil-2026)
 
 - Parapentiste  en  fauteuil  roulant  depuis  quelques  années, j'ai eu l'honneur d'être sélectionné pour intégrer en 2026 le collectif compétition de parapente handi-fauteuil de la FFVL, créé en 2025.
 
@@ -21,8 +22,6 @@ On a bien fait de prolonger :
 Quelle manche pour moi : Mon premier vrai vol cross, 1h40 et 14 kms dont je me repasse encore le parcours dans ma tête…
 Je termine 5ième !
 
-  #
-
 - **En juin 2026**, c'était le 2ième championnat de France de Précision d’Atterrissage, à Saint-Hilaire (38).
 J'ai eu la chance d'être invité à participer au stage d'entrainement qui a précédé la compétition. 
 Ce coup-ci, la météo au rendez-vous, enfin un peu caniculaire tout de même, a permis de réaliser 6 manches en compétitions et 4 vols en stages dont 2 où j'ai pu travailler le vol thermique et la PA3.
@@ -30,8 +29,6 @@ Ce qui est intéressant dans la **P**récision d’**A**tterrissage en fauteuil 
 
 A l'inverse, une approche ou un posé jugé non sécuritaire est éliminatoire.
 Je termine 6ième .
-
-  #
 
 - **Enfin, en octobre 2026**, les 2 groupes de ce jeune collectif se sont rassemblés à Font-Romeu (66), en dehors de toute compétition, pour continuer d’élaborer la dynamique interne au groupe mais aussi de réaliser des échanges mutuellement très enrichissants 
 avec, d'une part les jeunes du pôle espoir et d’autre part les étudiants en **S**ciences et **T**echniques des **A**ctivités **P**hysiques et **S**portives, que ce soit en salle, sur la pente école ou en vol. Certains d'entre nous ont pu boucler des manches de cross avec les jeunes du pôle espoir. 
