@@ -1,6 +1,6 @@
 ---
 layout: post
-title: (["Championnat de France de parapente de course handi fauteuil"] (https://parapente.ffvl.fr/championnat-de-france-parapente-course-handi-fauteuil-2026)
+title: "Championnat de France de parapente de course handi fauteuil"
 date: ’2026-05-01T20:00:00.000+02:00’
 author: Pascal BARRILLON
 thumbnail: evenements/IMG-20260517-WA0022b.jpg
