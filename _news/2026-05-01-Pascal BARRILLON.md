@@ -43,4 +43,6 @@ title : "Championnat de France de parapente de course handi fauteuil"
 
 [![]({{ site.static }}/evenements/IMG-20260517-WA0021c.jpg)]({{ site.static }}/evenements/IMG-20260517-WA0021c.jpg)
 
-##[Infos complémentaires sur le site de la FFVL](https://parapente.ffvl.fr/championnat-de-france-parapente-course-handi-fauteuil-2026).
+[Infos complémentaires sur le site de la FFVL](https://parapente.ffvl.fr/championnat-de-france-parapente-course-handi-fauteuil-2026).
+
+
