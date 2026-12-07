@@ -6,10 +6,11 @@ author: CDVL91
 thumbnail: evenements/LITE Image 2026-08-16 at 09.09.30 (1).jpeg
 ---
 
+  
+> Cette année encore, le parapente a été plébiscité par le Département de l’Essonne pour participer à la  
+# Journée Sport et Nature à CHAMARANDE le 23 mai 2026  
 
-Cette année encore, le parapente a été plébiscité par le Département de l’Essonne pour participer à la journée **Sport et Nature** le 23 mai 2026.  
-
-Le **C**omité **D**épartemental de **V**ol **L**ibre **91** a répondu présent.  
+### Le **C**omité **D**épartemental de **V**ol **L**ibre **91** a répondu présent.  
 
 Nous avons proposé la découverte de notre activité aux jeunes essonniens.  
 Avec les voiles des jeunes lycéens, déjà encadrés par le CDVL91, nous avons proposé des séances de gonflage sous l’oeil de moniteur et d’animateurs des clubs de l’Essonne (Piafs-MJC, Globe-Trot'air, Migrateurs)  
