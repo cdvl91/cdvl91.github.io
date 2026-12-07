@@ -8,7 +8,7 @@ thumbnail: evenements/LITE Image 2026-08-16 at 09.09.30 (1).jpeg
 
   
 > Cette année encore, le parapente a été plébiscité par le Département de l’Essonne pour participer à la  
-# Journée Sport et Nature à CHAMARANDE le 23 mai 2026  
+# Journée Sport et Nature le 23 mai 2026  
 
 ### Le **C**omité **D**épartemental de **V**ol **L**ibre **91** a répondu présent.  
 
@@ -21,3 +21,9 @@ Pour beaucoup d’entre eux, c’était une réelle découverte. Nous sommes en 
 Parmi la vingtaine d’adolescents initiés, peut-être un ou deux iront au bout du rêve de voler dans quelques années.
 
 Une très belle journée et une satisfaction des encadrants de voir l’émerveillement de ces jeunes.
+
+[![]({{ site.static }}/evenements/ParcCHARAMANDE2.jpeg)]({{ site.static }}/evenements/ParcCHARAMANDE2.jpeg)
+
+[![]({{ site.static }}/evenements/ParcCHARAMANDE3.jpeg)]({{ site.static }}/evenements/ParcCHARAMANDE3.jpeg)
+
+[![]({{ site.static }}/evenements/ParcCHARAMANDE4.jpeg)]({{ site.static }}/evenements/ParcCHARAMANDE4.jpeg)
