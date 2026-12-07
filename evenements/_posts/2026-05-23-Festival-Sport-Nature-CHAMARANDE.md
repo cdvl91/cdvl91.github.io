@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Journée Festival Sport et Nature à CHAMARANDE avec le Département de l’Essonne
+title:
 date: ’2026-05-23T20:00:00.000+02:00’
 author: CDVL91
 thumbnail: evenements/LITE Image 2026-08-16 at 09.09.30 (1).jpeg
