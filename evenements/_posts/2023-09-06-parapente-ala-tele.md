@@ -11,5 +11,5 @@ treuillage pour décoller sans aucun relief !*
 
 Une journaliste découvre le parapente grâce à une session Treuil organisée par les Migrateurs.
 
-[Visionnez la vidéo ici](https://www.rmcbfmplay.com/video/bfm-regions/ariane-a-teste/vol-en-parapente-en-seine-et-marne?contentId=Product::NEUF_BFMREGION_BRG601814A&universe=PROVIDER).
+[Visionnez la vidéo ici](https://www.youtube.com/watch?v=ujmXo4IqZ3c).
 
