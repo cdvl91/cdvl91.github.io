@@ -47,6 +47,6 @@ en vol. Notre pratique du gonflage s’est aussi fortement amélioré. Cela a bo
 notre détermination dans l’obtention du BP et la validation de nouvelles compétences.
 
 
-## Voir la vidéo
 ----
+## Voir la vidéo
 [![]({{ site.static }}/jeunesse/IconeVideo.png)](https://drive.google.com/file/d/1BG9H0az2J7Vjr4sulAbpytZQNHzr4ToE/view?usp=sharing)
