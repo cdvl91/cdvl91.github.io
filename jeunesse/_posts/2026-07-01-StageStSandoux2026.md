@@ -6,8 +6,8 @@ author: Rebecca KWAMI ZINGA
 thumbnail: jeunesse/CaptureStageProgressionStSandoux.jpg
 ---
 
-**“Les élèves prennent leur envol (Suite)”**
----
+## “Les élèves prennent leur envol" (Suite)  
+
 
 **I) Les Participants** 
  
