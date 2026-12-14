@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Compte rendu stage Démen’ciel Juillet 2025 à Orcières
+title: Stage Démen’ciel à Orcières - Juillet 2025 
 date: ’2025-07-29T19:00:00.000+02:00’
 author: Fabrice PEYRAT
 ---
