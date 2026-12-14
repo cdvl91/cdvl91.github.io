@@ -46,7 +46,7 @@ Ce stage a été un véritable tournant dans la progression de chacun : plus d�
 en vol. Notre pratique du gonflage s’est aussi fortement amélioré. Cela a boosté notre motivation et 
 notre détermination dans l’obtention du BP et la validation de nouvelles compétences.
 
+---
 
-----
-## Voir la vidéo
-[![]({{ site.static }}/jeunesse/IconeVideo.png)](https://drive.google.com/file/d/1BG9H0az2J7Vjr4sulAbpytZQNHzr4ToE/view?usp=sharing)
+## Découvrez leur vidéo (4 min.)
+<a href="https://drive.google.com/file/d/1nvmm324lWFNnyrDz_z1G8ygTcabOf51j/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="{{ site.static }}/jeunesse/IconeVideo.png"></a>
