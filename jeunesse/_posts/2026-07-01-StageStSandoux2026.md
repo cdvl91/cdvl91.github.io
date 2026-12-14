@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Compte rendu stage Progression jeunes à Saint Sandoux - Juin-Juillet 2026
+title: Stage Progression jeunes à Saint Sandoux - Juin-Juillet 2026
 date: ’2026-07-13T20:00:00.000+02:00’
 author: Rebecca KWAMI ZINGA
 thumbnail: jeunesse/CaptureStageProgressionStSandoux.jpg
 ---
 
 **“Les élèves prennent leur envol (Suite)”**
-
+---
 
 **I) Les Participants** 
  
