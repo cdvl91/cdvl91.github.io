@@ -12,8 +12,8 @@ Auteur : Fabrice PEYRAT
 ----
 
 
+<a href="https://1drv.ms/v/c/5fd522795955244c/EV6Otg6GNrVNu6J66MsVajkB9ldOL59DjZX1U44dXDxXHw" target="_blank" rel="noopener noreferrer"><img src="{{ site.static }}/jeunesse/IconeVideo.png"></a> 
 **Découvrez leur vidéo (1,30 min.)**
-<a href="https://1drv.ms/v/c/5fd522795955244c/EV6Otg6GNrVNu6J66MsVajkB9ldOL59DjZX1U44dXDxXHw" target="_blank" rel="noopener noreferrer"><img src="{{ site.static }}/jeunesse/IconeVideo.png"></a>
 
 ---
 
